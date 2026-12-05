@@ -1,0 +1,3 @@
+Member,Model,Dataset_Split,Label_Accuracy,Exact_Subset_Acc,Precision,Recall,Micro_F1
+Marwa,random_forest,Public 20% Test,0.9291,0.4675,0.8625,0.6493,0.7409
+Marwa,random_forest,Combined Private CSV,0.7686,0.0,0.7178,0.1598,0.2614
