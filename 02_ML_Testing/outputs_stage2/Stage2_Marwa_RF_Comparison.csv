@@ -1,0 +1,5 @@
+Model_Version,Dataset_Split,Label_Accuracy,Exact_Subset_Acc,Precision,Recall,Micro_F1
+Baseline_RF,Public 20% Test,0.9291,0.4675,0.8625,0.6493,0.7409
+Baseline_RF,Combined Private CSV,0.7686,0.0,0.7178,0.1598,0.2614
+Tuned_RF,Public 20% Test,0.7637,0.0459,0.3535,0.6196,0.4502
+Tuned_RF,Combined Private CSV,0.7034,0.0693,0.4102,0.3603,0.3837
