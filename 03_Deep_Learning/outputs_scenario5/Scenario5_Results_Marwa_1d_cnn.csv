@@ -1,0 +1,3 @@
+Split,Member,Model,Label_Accuracy,Exact_Subset_Accuracy,Precision,Recall,Micro_F1,Train_Time_Sec
+Public -> Private (Cross-App),Marwa,1D-CNN,0.771,0.007,0.6531,0.1656,0.2642,43.76
+Private Only (80/20 Local),Marwa,1D-CNN,0.86,0.3742,0.7796,0.6067,0.6824,15.17
