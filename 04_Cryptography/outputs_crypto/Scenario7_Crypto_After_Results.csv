@@ -1,0 +1,9 @@
+Artifact,Scheme,Orig_Size_KB,Enc_Size_KB,Encrypt_ms,Decrypt_ms,SHA256_Match,Tamper_Test
+1D-CNN Local (.pt),DH + Fernet,297.08,396.18,3.037,2.848,PASS,DETECTED
+1D-CNN Local (.pt),DH + AES-256-GCM,297.08,297.1,0.398,0.298,PASS,DETECTED
+1D-CNN Cross-App (.pt),DH + Fernet,297.15,396.29,2.103,1.43,PASS,DETECTED
+1D-CNN Cross-App (.pt),DH + AES-256-GCM,297.15,297.17,0.24,0.375,PASS,DETECTED
+Scenario 5 Results (.csv),DH + Fernet,0.25,0.43,0.223,0.242,PASS,DETECTED
+Scenario 5 Results (.csv),DH + AES-256-GCM,0.25,0.28,0.046,0.059,PASS,DETECTED
+Random Forest (.pkl),DH + Fernet,3213.08,4284.2,19.678,18.604,PASS,DETECTED
+Random Forest (.pkl),DH + AES-256-GCM,3213.08,3213.11,1.093,1.692,PASS,DETECTED

@@ -1,0 +1,43 @@
+{
+  "scenario": "Scenario 7: Crypto AFTER ML/DL (DH + Fernet & AES-256-GCM + SHA-256)",
+  "member": "Marwa",
+  "dh_handshake_ms": 517.54,
+  "artifacts": [
+    {
+      "artifact_label": "1D-CNN Local (.pt)",
+      "filename": "Scenario5_Marwa_1d_cnn_Private80_20.pt",
+      "orig_size_kb": 297.08,
+      "original_sha256": "46b69e60eb886c88ab692657db78427c48413b6a162ebd1da23ab0543c0c265f",
+      "fernet_enc_sha256": "4b7ad3ceaf67d3f9fa8f374adc026f94d1bd94ffd6757f23894fd017652604d6",
+      "aes256gcm_enc_sha256": "815d055a27405b909f3b60638ff6113f21a5da8eb4a0204bd38bdb4d207d3706",
+      "tamper_simulation_caught": true
+    },
+    {
+      "artifact_label": "1D-CNN Cross-App (.pt)",
+      "filename": "Scenario5_Marwa_1d_cnn_PublicToPrivate.pt",
+      "orig_size_kb": 297.15,
+      "original_sha256": "e48fa90abba459b3dd03f8ec73d1447d91b3c7076972a458bc42e5aa1a8c761d",
+      "fernet_enc_sha256": "3ca95ead0ab3be05e0d85726f38470b26e8c69aff874206db7a090934dcd363e",
+      "aes256gcm_enc_sha256": "a9dc487c6bccdd6263d5400fdd1f06cc47327b251b85e68b573022c404816008",
+      "tamper_simulation_caught": true
+    },
+    {
+      "artifact_label": "Scenario 5 Results (.csv)",
+      "filename": "Scenario5_Results_Marwa_1d_cnn.csv",
+      "orig_size_kb": 0.25,
+      "original_sha256": "9a1ab78f2826fcf2d0cc45c78a11a39a2e380336421eb3904c88985b317d524f",
+      "fernet_enc_sha256": "a3b06d8a10e11463c8df80b68f6edd5026c67ac3676e4dfe20fc5393d286965a",
+      "aes256gcm_enc_sha256": "15a2d33a8d53cde07039bbf8dacae0f2b9878af3b4c3fe71c5844caa86cc1af6",
+      "tamper_simulation_caught": true
+    },
+    {
+      "artifact_label": "Random Forest (.pkl)",
+      "filename": "Marwa_RF_Local_Model.pkl",
+      "orig_size_kb": 3213.08,
+      "original_sha256": "54ef131a093434355e9da7b2a215e2a39419a2768e99a87a43986dc451fd4566",
+      "fernet_enc_sha256": "94d9ae50a031d858ddf1d7bcb0d1f07a7a004d1219523da72ecbd2c5b58ad9a0",
+      "aes256gcm_enc_sha256": "eae9b4534f67ef12e16a8d49ce1047521885840ef14db2086997d3160663c7ad",
+      "tamper_simulation_caught": true
+    }
+  ]
+}
