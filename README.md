@@ -72,6 +72,8 @@ Both public ExtraSensory and team Sensor Logger recordings are aligned onto the 
 | **Logistic Regression** | Zainab | 0.33 | **0.38** | 0.09 |
 | **K-Nearest Neighbors** | Harneet | 0.72 | 0.29 | **0.48** |
 
+
+
 ### PyTorch Deep Learning — Scenario 5 (Cross-App vs. Local 80/20)
 
 | Architecture | Owner | Cross-App F1 | Local 80/20 F1 | Local Subset Acc | Key Strength |
@@ -92,6 +94,8 @@ Both public ExtraSensory and team Sensor Logger recordings are aligned onto the 
 - **Laplace Differential Privacy:** Tightening privacy budget from `ε = 10` to `ε = 1` trades Micro F1 from **`0.9446`** down to **`0.7299`**.
 
 ![Scenario 6 Privacy Utility Chart](04_Cryptography/outputs_crypto/Scenario6_Privacy_Utility_Chart.png)
+
+
 
 ### Scenario 7 — Post-ML Artifact Encryption & Tamper Proofing
 - **4 Protected Artifacts:** Local 1D-CNN (`.pt`), Cross-App 1D-CNN (`.pt`), Scenario 5 Results (`.csv`), and Local Random Forest (`3.21 MB` `.pkl`).
